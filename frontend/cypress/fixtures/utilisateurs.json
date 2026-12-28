@@ -1,0 +1,20 @@
+{
+    "admin" : {
+        "email" : "admin@padel.com",
+        "password" : "Admin@2025!"
+        },
+
+    "joueur" : {
+        "email" : "joueur@padel.com",
+        "password" : "Joueur@2025!"
+        },
+
+    "nouveauJoueur" : {
+        "first_name" : "Anne-sophie",
+        "last_name" : "Bateau",
+        "company" : "DataFlow",
+        "license_number" : "L112345",
+        "email" : "anne-sophie@padel.com",
+        "password" : "anne-sophie@2025!"
+    }
+}
